@@ -13,4 +13,4 @@ SQL Server and Power BI project using made-up sample data.
 - Orthopaedics has the longest average stay
 - Admissions are highest in July and August
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
